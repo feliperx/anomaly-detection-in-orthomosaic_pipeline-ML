@@ -1,0 +1,386 @@
+{
+  "timestamp": "2026-04-12T23:54:22.101958",
+  "pipeline_version": "v4_clean",
+  "dataset": {
+    "csv_file": "dataset_features.csv",
+    "n_samples": 20,
+    "n_features": 13,
+    "class_distribution": {
+      "normal": 13,
+      "defective": 7
+    }
+  },
+  "validation": {
+    "method": "Leave-One-Out Cross-Validation (LOO-CV)",
+    "n_splits": 20,
+    "description": "Cada iteracao treina com n-1 amostras e testa em 1"
+  },
+  "hyperparameters": {
+    "random_forest": {
+      "n_estimators": 150,
+      "max_depth": 3,
+      "min_samples_leaf": 2,
+      "class_weight": "{0: 1, 1: 3}",
+      "random_state": 44
+    },
+    "svm": {
+      "kernel": "rbf",
+      "C": 1.0,
+      "gamma": "scale",
+      "class_weight": "{0: 1, 1: 3}",
+      "random_state": 44
+    }
+  },
+  "results": {
+    "random_forest": {
+      "metrics": {
+        "accuracy": 0.85,
+        "precision": 0.75,
+        "recall": 0.8571428571428571,
+        "f1_score": 0.8,
+        "auroc": 0.8571428571428571
+      },
+      "optimal_threshold": {
+        "threshold": 0.5399435286935286,
+        "youden_index": 0.7802197802197801,
+        "sensitivity": 0.8571428571428571,
+        "specificity": 0.9230769230769231
+      },
+      "scenes": [
+        {
+          "scene_id": "aukerman",
+          "label": "Normal",
+          "anomaly_score": 0.10261416361416362
+        },
+        {
+          "scene_id": "brighton-beach",
+          "label": "Defeituoso",
+          "anomaly_score": 0.1651590909090909
+        },
+        {
+          "scene_id": "helenenschacht",
+          "label": "Normal",
+          "anomaly_score": 0.2418677097756045
+        },
+        {
+          "scene_id": "lewis",
+          "label": "Defeituoso",
+          "anomaly_score": 0.5864693581272529
+        },
+        {
+          "scene_id": "sance",
+          "label": "Normal",
+          "anomaly_score": 0.26145594601476957
+        },
+        {
+          "scene_id": "sheffield-park-1",
+          "label": "Normal",
+          "anomaly_score": 0.16123809523809524
+        },
+        {
+          "scene_id": "sheffield-park-3",
+          "label": "Normal",
+          "anomaly_score": 0.10347619047619046
+        },
+        {
+          "scene_id": "toledo",
+          "label": "Normal",
+          "anomaly_score": 0.11414285714285713
+        },
+        {
+          "scene_id": "waterbury",
+          "label": "Normal",
+          "anomaly_score": 0.7660577200577199
+        },
+        {
+          "scene_id": "wietrznia",
+          "label": "Normal",
+          "anomaly_score": 0.17312670973621738
+        },
+        {
+          "scene_id": "anthropic-forest-1",
+          "label": "Normal",
+          "anomaly_score": 0.11690448751399515
+        },
+        {
+          "scene_id": "dataset-2310",
+          "label": "Defeituoso",
+          "anomaly_score": 0.5786015037593985
+        },
+        {
+          "scene_id": "aricanduva-1",
+          "label": "Normal",
+          "anomaly_score": 0.1544761904761905
+        },
+        {
+          "scene_id": "aricanduva-2",
+          "label": "Normal",
+          "anomaly_score": 0.342
+        },
+        {
+          "scene_id": "paru-p2",
+          "label": "Defeituoso",
+          "anomaly_score": 0.7175625763125764
+        },
+        {
+          "scene_id": "cupixi",
+          "label": "Defeituoso",
+          "anomaly_score": 0.5399435286935286
+        },
+        {
+          "scene_id": "imagery-2309",
+          "label": "Defeituoso",
+          "anomaly_score": 0.5719148629148628
+        },
+        {
+          "scene_id": "lixo-restauracao",
+          "label": "Normal",
+          "anomaly_score": 0.5094325396825397
+        },
+        {
+          "scene_id": "puerto-maldonado",
+          "label": "Normal",
+          "anomaly_score": 0.22497691197691203
+        },
+        {
+          "scene_id": "makata-malawi",
+          "label": "Defeituoso",
+          "anomaly_score": 0.7095809745809747
+        }
+      ]
+    },
+    "svm": {
+      "metrics": {
+        "accuracy": 0.8,
+        "precision": 0.8,
+        "recall": 0.5714285714285714,
+        "f1_score": 0.6666666666666666,
+        "auroc": 0.8901098901098901
+      },
+      "optimal_threshold": {
+        "threshold": 0.3788100799392057,
+        "youden_index": 0.7802197802197801,
+        "sensitivity": 0.8571428571428571,
+        "specificity": 0.9230769230769231
+      },
+      "scenes": [
+        {
+          "scene_id": "aukerman",
+          "label": "Normal",
+          "anomaly_score": 0.048870560646541675
+        },
+        {
+          "scene_id": "brighton-beach",
+          "label": "Defeituoso",
+          "anomaly_score": 0.3154870183644442
+        },
+        {
+          "scene_id": "helenenschacht",
+          "label": "Normal",
+          "anomaly_score": 0.2762341835218707
+        },
+        {
+          "scene_id": "lewis",
+          "label": "Defeituoso",
+          "anomaly_score": 0.420985417570002
+        },
+        {
+          "scene_id": "sance",
+          "label": "Normal",
+          "anomaly_score": 0.3176424240182594
+        },
+        {
+          "scene_id": "sheffield-park-1",
+          "label": "Normal",
+          "anomaly_score": 0.13598741308613657
+        },
+        {
+          "scene_id": "sheffield-park-3",
+          "label": "Normal",
+          "anomaly_score": 0.05861763615096376
+        },
+        {
+          "scene_id": "toledo",
+          "label": "Normal",
+          "anomaly_score": 0.3613168246783761
+        },
+        {
+          "scene_id": "waterbury",
+          "label": "Normal",
+          "anomaly_score": 0.9541880216217088
+        },
+        {
+          "scene_id": "wietrznia",
+          "label": "Normal",
+          "anomaly_score": 0.08035665252792154
+        },
+        {
+          "scene_id": "anthropic-forest-1",
+          "label": "Normal",
+          "anomaly_score": 0.31732319169532985
+        },
+        {
+          "scene_id": "dataset-2310",
+          "label": "Defeituoso",
+          "anomaly_score": 0.3788100799392057
+        },
+        {
+          "scene_id": "aricanduva-1",
+          "label": "Normal",
+          "anomaly_score": 0.21021712522202382
+        },
+        {
+          "scene_id": "aricanduva-2",
+          "label": "Normal",
+          "anomaly_score": 0.15210849940862867
+        },
+        {
+          "scene_id": "paru-p2",
+          "label": "Defeituoso",
+          "anomaly_score": 0.8173201440450056
+        },
+        {
+          "scene_id": "cupixi",
+          "label": "Defeituoso",
+          "anomaly_score": 0.898235935130975
+        },
+        {
+          "scene_id": "imagery-2309",
+          "label": "Defeituoso",
+          "anomaly_score": 0.46223550966687416
+        },
+        {
+          "scene_id": "lixo-restauracao",
+          "label": "Normal",
+          "anomaly_score": 0.25726755933992995
+        },
+        {
+          "scene_id": "puerto-maldonado",
+          "label": "Normal",
+          "anomaly_score": 0.3113362286696293
+        },
+        {
+          "scene_id": "makata-malawi",
+          "label": "Defeituoso",
+          "anomaly_score": 0.5816371532529947
+        }
+      ]
+    }
+  },
+  "feature_importance": {
+    "random_forest": [
+      {
+        "feature": "dino_dist_max",
+        "importance": 0.2084155294507774,
+        "importance_pct": 20.84155294507774
+      },
+      {
+        "feature": "std_raw_max",
+        "importance": 0.17227917795278147,
+        "importance_pct": 17.227917795278145
+      },
+      {
+        "feature": "iqr_max",
+        "importance": 0.16344965249496465,
+        "importance_pct": 16.344965249496465
+      },
+      {
+        "feature": "loc_var_mean_mean",
+        "importance": 0.10971633360222706,
+        "importance_pct": 10.971633360222706
+      },
+      {
+        "feature": "grad_p95_max",
+        "importance": 0.06944037749371983,
+        "importance_pct": 6.944037749371983
+      },
+      {
+        "feature": "grad_mean_mean",
+        "importance": 0.06878001871963381,
+        "importance_pct": 6.878001871963381
+      },
+      {
+        "feature": "grad_std_mean",
+        "importance": 0.04349769912347491,
+        "importance_pct": 4.349769912347491
+      },
+      {
+        "feature": "std_raw_mean",
+        "importance": 0.0407090032695496,
+        "importance_pct": 4.07090032695496
+      },
+      {
+        "feature": "iqr_mean",
+        "importance": 0.03311657344064286,
+        "importance_pct": 3.311657344064286
+      },
+      {
+        "feature": "grad_p95_mean",
+        "importance": 0.028771766468531794,
+        "importance_pct": 2.8771766468531794
+      }
+    ],
+    "svm": [
+      {
+        "feature": "nan_frac_mean",
+        "importance": 1.0,
+        "importance_pct": 100.0,
+        "raw_importance": 0.03599999999999996
+      },
+      {
+        "feature": "loc_var_mean_mean",
+        "importance": 0.6666666666666665,
+        "importance_pct": 66.66666666666666,
+        "raw_importance": 0.02399999999999997
+      },
+      {
+        "feature": "iqr_max",
+        "importance": 0.6388888888888904,
+        "importance_pct": 63.88888888888904,
+        "raw_importance": -0.02300000000000003
+      },
+      {
+        "feature": "dino_dist_max",
+        "importance": 0.2777777777777777,
+        "importance_pct": 27.777777777777768,
+        "raw_importance": 0.009999999999999986
+      },
+      {
+        "feature": "std_raw_max",
+        "importance": 0.11111111111111176,
+        "importance_pct": 11.111111111111176,
+        "raw_importance": -0.004000000000000019
+      },
+      {
+        "feature": "grad_p95_max",
+        "importance": 0.027777777777777832,
+        "importance_pct": 2.777777777777783,
+        "raw_importance": -0.0010000000000000009
+      },
+      {
+        "feature": "grad_mean_mean",
+        "importance": 0.027777777777777832,
+        "importance_pct": 2.777777777777783,
+        "raw_importance": -0.0010000000000000009
+      },
+      {
+        "feature": "dino_dist_mean",
+        "importance": 0.0,
+        "importance_pct": 0.0,
+        "raw_importance": 0.0
+      },
+      {
+        "feature": "coeff_var_mean",
+        "importance": 0.0,
+        "importance_pct": 0.0,
+        "raw_importance": 0.0
+      },
+      {
+        "feature": "grad_std_mean",
+        "importance": 0.0,
+        "importance_pct": 0.0,
+        "raw_importance": 0.0
+      }
+    ]
+  }
+}

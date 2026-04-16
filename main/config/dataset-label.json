@@ -1,0 +1,108 @@
+
+{
+  "dataset_root": "../../../drone_db/db_v2",
+  "use_dsm": true,
+  "scenes": [
+    {
+      "folder": "odm-aukerman",
+      "scene_id": "aukerman",
+      "label": "Normal"
+    },
+    {
+      "folder": "odm-brighton-beach",
+      "scene_id": "brighton-beach",
+      "label": "Defeituoso"
+    },
+    {
+      "folder": "odm-helenenschacht",
+      "scene_id": "helenenschacht",
+      "label": "Normal"
+    },
+    {
+      "folder": "odm-lewis",
+      "scene_id": "lewis",
+      "label": "Defeituoso"
+    },
+    {
+      "folder": "odm-sance",
+      "scene_id": "sance",
+      "label": "Normal"
+    },
+    {
+      "folder": "odm-sheffield-park-1",
+      "scene_id": "sheffield-park-1",
+      "label": "Normal"
+    },
+    {
+      "folder": "odm-sheffield-park-3",
+      "scene_id": "sheffield-park-3",
+      "label": "Normal"
+    },
+    {
+      "folder": "odm-toledo",
+      "scene_id": "toledo",
+      "label": "Normal"
+    },
+    {
+      "folder": "odm-waterbury",
+      "scene_id": "waterbury",
+      "label": "Normal"
+    },
+    {
+      "folder": "odm-wietrznia",
+      "scene_id": "wietrznia",
+      "label": "Normal"
+    },
+
+    {
+      "folder": "Anthropic-forest-1-ID-1958-all",
+      "scene_id": "anthropic-forest-1",
+      "label": "Normal"
+    },
+    {
+      "folder": "Dataset_20230507_1719-ID-2310-5-11-2023-all",
+      "scene_id": "dataset-2310",
+      "label": "Defeituoso"
+    },
+    {
+      "folder": "Floresta-Aricanduva-1-ID-7342-all",
+      "scene_id": "aricanduva-1",
+      "label": "Normal"
+    },
+    {
+      "folder": "Floresta-Aricanduva-2-ID-7343-all",
+      "scene_id": "aricanduva-2",
+      "label": "Normal"
+    },
+    {
+      "folder": "Floresta-Estadual-do-Paru-P2-ID-1642-9-18-2022-Voo-borda-all",
+      "scene_id": "paru-p2",
+      "label": "Defeituoso"
+    },
+    {
+      "folder": "Florestra-Ombrcila-Cupixi-ID-3584-9-26-2021-all",
+      "scene_id": "cupixi",
+      "label": "Defeituoso"
+    },
+    {
+      "folder": "IMAGERY-Drone-ID-2309-5-11-2023-all",
+      "scene_id": "imagery-2309",
+      "label": "Defeituoso"
+    },
+    {
+      "folder": "Lixo-em-restaurao-ID-4157-10-11-2023-all",
+      "scene_id": "lixo-restauracao",
+      "label": "Normal"
+    },
+    {
+      "folder": "Puerto-Maldonado-Peru-ID-8220-all",
+      "scene_id": "puerto-maldonado",
+      "label": "Normal"
+    },
+    {
+      "folder": "Makata-Malawi_20260206-ID-16416-all",
+      "scene_id": "makata-malawi",
+      "label": "Defeituoso"
+    }
+  ]
+}
